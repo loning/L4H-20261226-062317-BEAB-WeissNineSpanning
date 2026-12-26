@@ -1,4 +1,4 @@
-import SpanningEncoding
+import ComputableCounting
 import Mathlib.Combinatorics.SimpleGraph.Operations
 
 namespace WeissNine
